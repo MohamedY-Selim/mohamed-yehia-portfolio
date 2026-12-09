@@ -8,7 +8,7 @@ export const titles = [
 /** Hero metrics — values align with CV / portfolio claims */
 export const heroStats = [
   { value: "6+", label: "Years Experience" },
-  { value: "10x", label: "ISTQB Certified" },
+  { value: "11x", label: "ISTQB Certified" },
   { value: "50+", label: "Projects Delivered" },
   { value: "Fintech · Retail · Enterprise", label: "Domain Depth", wide: true }
 ];
@@ -159,7 +159,8 @@ export const certifications = [
   { code: "CTAL-TTA", name: "Certified Tester Advanced Level - Technical Test Analyst" },
   { code: "CT-AI", name: "Certified Tester - AI Testing" },
   {code: "CT-GENAI", name: "Certified Tester - Testing with Generative AI"},
-  {code: "CTAL-TM", name: "Certified Tester Advanced Level - Test Management"}
+  {code: "CTAL-TM", name: "Certified Tester Advanced Level - Test Management"},
+  {code: "CT-SEC", name: "Certified Tester - Security Tester"},
 ];
 
 /** Enterprise-style case studies derived from CV highlights */

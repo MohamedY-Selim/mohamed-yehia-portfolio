@@ -5,10 +5,10 @@ function Certifications({ certifications }) {
   return (
     <section id="certifications" className="section-wrapper">
       <SectionHeading
-        eyebrow="Certifications"
-        title="ISTQB® advanced depth"
-        subtitle="Nine credentials spanning foundation, agile, mobile, automation, AI, and advanced technical test engineering—signals seriousness to hiring managers."
-      />
+  eyebrow="Certifications"
+  title="ISTQB® Professional Certifications"
+  subtitle={`${certifications.length} ISTQB® Certifications spanning Foundation, Agile, Mobile, Test Automation, AI, Security, and Advanced Test Engineering.`}
+/>
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {certifications.map((cert, index) => (
           <motion.div

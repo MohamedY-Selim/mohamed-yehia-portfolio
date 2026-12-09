@@ -1,13 +1,11 @@
 export const titles = [
-  "Sofware Quality Control Team Lead",
-  "Software Quality Control Team Lead @ iGenTech",
-  "QC Squad Lead @ Giza Systems - Solutions by STC - NEOM Project",
-  "ISTQB® 10x Certified Tester"
+  "Software Quality Assurance Team Lead @ iGenTech",
+  "Principal Software Quality Engineer",
+  "ISTQB® 11x Certified Tester"
 ];
-
 /** Hero metrics — values align with CV / portfolio claims */
 export const heroStats = [
-  { value: "6+", label: "Years Experience" },
+  { value: "7+", label: "Years Experience" },
   { value: "11x", label: "ISTQB Certified" },
   { value: "50+", label: "Projects Delivered" },
   { value: "Fintech · Retail · Enterprise", label: "Domain Depth", wide: true }
@@ -16,8 +14,8 @@ export const heroStats = [
 export const experiences = [
     {
     company: "iGenTech",
-    role: "QC Team Lead",
-    subRole: "Senior QA Engineer",
+    role: "QA Team Lead",
+    subRole: "Principal QA Engineer",
     duration: "Jul 2024 – Present",
     location: "Full-Time · Hybrid · Giza, Egypt",
     flagship: true,

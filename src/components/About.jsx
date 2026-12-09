@@ -17,7 +17,7 @@ function About() {
         className="glass-card border-slate-700/50 p-7 sm:p-8"
       >
         <p className="max-w-3xl text-base leading-[1.75] text-slate-600 dark:text-slate-300 sm:text-[1.05rem]">
-          Six-plus years shipping quality for fintech, retail, logistics, and national-scale programs. I lead squads,
+          Seven-plus years shipping quality for fintech, retail, logistics, and national-scale programs. I lead squads,
           define QA strategy, and deliver automation that shortens feedback loops—without sacrificing governance. My
           default is evidence stakeholders trust: traceable coverage, API and performance discipline, and CI/CD-ready
           assets that hold up in enterprise reviews.

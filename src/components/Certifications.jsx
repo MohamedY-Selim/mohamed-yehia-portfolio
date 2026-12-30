@@ -7,7 +7,7 @@ function Certifications({ certifications }) {
       <SectionHeading
   eyebrow="Certifications"
   title="ISTQB® Professional Certifications"
-  subtitle={`${certifications.length} ISTQB® Certifications spanning Foundation, Agile, Mobile, Test Automation, AI, Security, and Advanced Test Engineering.`}
+  subtitle={`${certifications.length} ISTQB® Certifications spanning Foundation, Agile, Mobile, Test Automation, AI, Performance, Security, and Advanced Test Engineering.`}
 />
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {certifications.map((cert, index) => (

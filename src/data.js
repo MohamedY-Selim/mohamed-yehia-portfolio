@@ -1,12 +1,12 @@
 export const titles = [
   "Software Quality Assurance Team Lead @ iGenTech",
   "Principal Software Quality Engineer",
-  "ISTQB® 11x Certified Tester"
+  "ISTQB® 12x Certified Tester"
 ];
 /** Hero metrics — values align with CV / portfolio claims */
 export const heroStats = [
   { value: "7+", label: "Years Experience" },
-  { value: "11x", label: "ISTQB Certified" },
+  { value: "12x", label: "ISTQB Certified" },
   { value: "50+", label: "Projects Delivered" },
   { value: "Fintech · Retail · Enterprise", label: "Domain Depth", wide: true }
 ];
@@ -159,6 +159,7 @@ export const certifications = [
   {code: "CT-GENAI", name: "Certified Tester - Testing with Generative AI"},
   {code: "CTAL-TM", name: "Certified Tester Advanced Level - Test Management"},
   {code: "CT-SEC", name: "Certified Tester - Security Tester"},
+  {code: "CT-PT", name: "Certified Tester - Performance Testing"},
 ];
 
 /** Enterprise-style case studies derived from CV highlights */

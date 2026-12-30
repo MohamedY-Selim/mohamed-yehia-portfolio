@@ -1,6 +1,6 @@
 # Mohamed Yehia Portfolio
 
-Modern, responsive personal portfolio for a Senior QA Automation Engineer and Software Quality Control Team Lead.
+Modern, responsive personal portfolio for a Principal Software Quality Engineer and Software Quality Assurance Team Lead.
 
 ## Stack
 

@@ -20,8 +20,8 @@
   <rect x="48" y="48" width="1104" height="534" rx="28" stroke="rgba(148,163,184,0.12)" stroke-width="1" fill="rgba(15,23,42,0.4)"/>
   <text x="88" y="128" fill="#64748b" font-family="system-ui,Segoe UI,sans-serif" font-size="20" font-weight="600" letter-spacing="0.4em">PORTFOLIO</text>
   <text x="88" y="220" fill="#f8fafc" font-family="system-ui,Segoe UI,sans-serif" font-size="60" font-weight="800" letter-spacing="-0.03em">Mohamed Yehia</text>
-  <text x="88" y="290" fill="#7dd3fc" font-family="system-ui,Segoe UI,sans-serif" font-size="32" font-weight="600">Senior QA Automation Engineer &amp; SDET</text>
-  <text x="88" y="348" fill="#94a3b8" font-family="system-ui,Segoe UI,sans-serif" font-size="22">ISTQB 7x | Automation | API | Performance | CI/CD | QA Leadership</text>
+  <text x="88" y="290" fill="#7dd3fc" font-family="system-ui,Segoe UI,sans-serif" font-size="32" font-weight="600">Principal Software Quality Engineer</text>
+  <text x="88" y="348" fill="#94a3b8" font-family="system-ui,Segoe UI,sans-serif" font-size="22">ISTQB 12x | Automation | API | Performance | CI/CD | QA Leadership</text>
   <rect x="88" y="398" width="380" height="5" rx="2.5" fill="url(#ogAccent)"/>
   <text x="88" y="468" fill="#475569" font-family="system-ui,Segoe UI,sans-serif" font-size="17">Enterprise quality engineering</text>
   <g transform="translate(940 100)">
